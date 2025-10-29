@@ -367,7 +367,7 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 [[package]]
 name = "oxdraw"
 version = "0.1.0"
-source = "git+https://github.com/hongjr03/oxdraw.git?rev=fd060932e6e1bb44ab67724d1f70ce919d25b1ae#fd060932e6e1bb44ab67724d1f70ce919d25b1ae"
+source = "git+https://github.com/RohanAdwankar/oxdraw.git?rev=0a8af37172ae533dca7f78f4e127ce8f4364574a#0a8af37172ae533dca7f78f4e127ce8f4364574a"
 dependencies = [
  "anyhow",
  "clap",

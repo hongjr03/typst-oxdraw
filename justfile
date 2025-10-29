@@ -5,3 +5,12 @@ build:
 
 docs:
     typlite README.typ --assets-path assets
+
+publish:    
+    cp -r assets typst-package/assets
+    cp README.md typst-package/README.md
+    cp LICENSE typst-package/LICENSE
+    cd typst-package && typship publish universe
+    rm -rf typst-package/assets
+    rm typst-package/README.md
+    rm typst-package/LICENSE

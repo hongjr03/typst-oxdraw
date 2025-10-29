@@ -8,5 +8,6 @@ repository = "https://github.com/hongjr03/typst-oxdraw"
 keywords = ["mermaid", "diagram", "flowchart", "visualization"]
 categories = ["visualization"]
 disciplines = ["computer-science", "engineering"]
+exclude = ["assets"]
 
 [tool]

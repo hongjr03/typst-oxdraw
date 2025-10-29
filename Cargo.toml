@@ -8,7 +8,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 anyhow = "1.0.100"
-oxdraw = { git = "https://github.com/hongjr03/oxdraw.git", version = "0.1.0", default-features = false, rev = "fd060932e6e1bb44ab67724d1f70ce919d25b1ae" }
+oxdraw = { git = "https://github.com/RohanAdwankar/oxdraw.git", version = "0.1.0", default-features = false, rev = "0a8af37172ae533dca7f78f4e127ce8f4364574a" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 typst-wasm-protocol = "0.0.2"
